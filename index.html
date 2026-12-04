@@ -102,6 +102,25 @@ nav div::-webkit-scrollbar{display:none}nav div{overflow-x:auto;white-space:nowr
 .kxg::after{display:none}
 .kxg figure:first-child img{-webkit-mask-image:linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent)}
 .kxg figure+figure img{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 33%),linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 33%),linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent);mask-composite:intersect}}
+</style><style>
+.kxp{position:relative}.kxhud{display:none}
+@media(max-width:700px){
+.kxg.drift{scroll-snap-type:none}
+.kxhud{display:block;position:absolute;inset:0;pointer-events:none;font:600 9.5px/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.16em;text-transform:uppercase;color:#e9e4ff}
+.kxhud .c{position:absolute;width:16px;height:16px;border:1.5px solid var(--cy)}
+.kxhud .tl{top:12px;left:12px;border-right:0;border-bottom:0}.kxhud .tr{top:12px;right:12px;border-left:0;border-bottom:0}
+.kxhud .bl{bottom:12px;left:12px;border-right:0;border-top:0}.kxhud .br{bottom:12px;right:12px;border-left:0;border-top:0}
+.kxr1,.kxr2,.kxr3{position:absolute;top:18px;text-shadow:0 1px 6px #000}.kxr1{left:36px;display:flex;align-items:center;gap:7px}.kxr2{right:36px}.kxr3{top:auto;bottom:30px;left:36px;opacity:.75}
+.kxr1 b{width:6px;height:6px;border-radius:50%;background:#ff3b5c;box-shadow:0 0 8px #ff3b5c;animation:kxblink 1.4s steps(2) infinite}
+.kxf{font-style:normal;color:var(--cy)}
+.kxtr{position:absolute;left:36px;right:36px;bottom:19px;height:2px;background:rgba(255,255,255,.18);overflow:hidden}
+.kxpb{display:block;height:100%;width:100%;background:var(--cy);box-shadow:0 0 10px var(--cy);transform-origin:left;transform:scaleX(0)}
+.kxsc{position:absolute;left:0;right:0;top:0;height:28%;background:linear-gradient(180deg,transparent,rgba(166,107,255,.10) 85%,rgba(166,107,255,.55) 100%);animation:kxscan 5s linear infinite;opacity:.8}
+.kxhud::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.09) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
+}
+@keyframes kxblink{50%{opacity:.15}}
+@keyframes kxscan{0%{transform:translateY(-100%)}100%{transform:translateY(360%)}}
+@media(prefers-reduced-motion:reduce){.kxsc,.kxr1 b{animation:none}.kxsc{display:none}}
 </style><meta name="description" content="Official site of Jamal J. Moore: Maryland-born drummer, producer and musical director behind Band Electrik and Kairos Worldwide. On tour with Ariana Grande and Stray Kids. 2025 Drumeo Pop Drummer of the Year.">
 <link rel="canonical" href="https://jamaljmoore.com/">
 <meta property="og:type" content="profile"><meta property="og:site_name" content="Jamal J. Moore"><meta property="og:title" content="Jamal J. Moore — Drummer · Producer · Artist · Architect"><meta property="og:description" content="Drummer, producer and musical director behind Band Electrik and Kairos Worldwide."><meta property="og:url" content="https://jamaljmoore.com/"><meta property="og:image" content="https://jamaljmoore.com/assets/img-54ab8073dc.jpg">
@@ -152,7 +171,7 @@ nav div::-webkit-scrollbar{display:none}nav div{overflow-x:auto;white-space:nowr
 <div class="kxh"><span class="l"><img src="assets/img-aa8043fdad.png" alt="Kairos Worldwide logo">Kairos Worldwide</span><span>Clothing &amp; Inspiration</span></div>
 
 <p class="lead kxl">The right moment, worn. Kairos is the Greek word for it, and Kairos Worldwide is the clothing and inspiration brand built around it.</p>
-<div class="kxg rv"><figure><img src="assets/img-ad896aeb17.jpg" alt="Kairos Worldwide hoodie, back print" loading="lazy"></figure><figure><img src="assets/img-5f72cabd55.jpg" alt="Kairos Worldwide hoodie, back print" loading="lazy"></figure><figure><img src="assets/img-a50c11ca40.jpg" alt="Kairos Worldwide hoodie, back print" loading="lazy"></figure><figure><img src="assets/img-e38e52e088.jpg" alt="Kairos Worldwide hoodie, back print" loading="lazy"></figure></div>
+<div class="kxp"><div class="kxg rv"><figure><img src="assets/img-ad896aeb17.jpg" alt="Kairos Worldwide hoodie, back print" loading="lazy"></figure><figure><img src="assets/img-5f72cabd55.jpg" alt="Kairos Worldwide hoodie, back print" loading="lazy"></figure><figure><img src="assets/img-a50c11ca40.jpg" alt="Kairos Worldwide hoodie, back print" loading="lazy"></figure><figure><img src="assets/img-e38e52e088.jpg" alt="Kairos Worldwide hoodie, back print" loading="lazy"></figure></div><div class="kxhud" aria-hidden="true"><span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span><span class="kxr1"><b></b>Rec &middot; Kairos / DC</span><span class="kxr2"><em class="kxf">01</em>/04</span><span class="kxr3">38.90&deg;N 77.03&deg;W</span><span class="kxsc"></span><span class="kxtr"><i class="kxpb"></i></span></div></div>
 <div class="btns" style="margin-top:34px"><a class="btn kb1" href="https://kairosworldwidemerch.com" target="_blank" rel="noopener">Enter Kairos Worldwide</a></div>
 </div></section>
 
@@ -174,4 +193,17 @@ q("#sf").addEventListener("submit",e=>{e.preventDefault();try{localStorage.setIt
 const DATES=[];/* add dates like {m:"NOV",d:"14",c:"City, ST",v:"Venue",u:"https://tickets",t:"Tickets"} */
 (function(){const l=q("#dl");if(!l)return;if(!DATES.length){l.innerHTML='<div class="empty"><h3>New dates dropping soon</h3><p>Stay locked in to hear first.</p><a class="btn p" href="#lock" style="margin-top:14px">Lock me in</a></div>';return}
 DATES.forEach(x=>{const r=document.createElement("div");r.className="dt";const d=document.createElement("b"),s=document.createElement("small");s.textContent=x.m;d.append(s,document.createTextNode(x.d));const i=document.createElement("div"),h3=document.createElement("h3"),pp=document.createElement("p");h3.textContent=x.c;pp.textContent=x.v;i.append(h3,pp);r.append(d,i);if(x.u){const a=document.createElement("a");a.className="btn";a.href=x.u;a.target="_blank";a.rel="noopener";a.textContent=x.t||"Details";r.append(a)}l.append(r)})})();
-</script></body></html>
+</script><script>(()=>{const g=document.querySelector('.kxg');if(!g)return;const f=document.querySelector('.kxf'),pb=document.querySelector('.kxpb'),n=g.children.length;
+const mq=matchMedia('(max-width:700px)'),rm=matchMedia('(prefers-reduced-motion:reduce)');
+let x=0,dir=1,hold=0,last=0,idle=0,vis=false,raf=0;
+const upd=()=>{const m=g.scrollWidth-g.clientWidth;const t=m>0?g.scrollLeft/m:0;pb&&(pb.style.transform='scaleX('+t.toFixed(3)+')');f&&(f.textContent=String(Math.min(n,1+Math.round(t*(n-1)))).padStart(2,'0'))};
+g.addEventListener('scroll',upd,{passive:true});
+const stop=()=>{idle=performance.now()+3500;g.classList.remove('drift')};
+['touchstart','pointerdown','wheel'].forEach(e=>g.addEventListener(e,stop,{passive:true}));
+const tick=t=>{raf=requestAnimationFrame(tick);const dt=Math.min(50,t-(last||t));last=t;
+if(!vis||!mq.matches||rm.matches)return;if(t<idle)return;
+if(!g.classList.contains('drift')){g.classList.add('drift');x=g.scrollLeft}
+if(t<hold)return;const m=g.scrollWidth-g.clientWidth;x+=dir*dt*.028;
+if(x>=m){x=m;dir=-1;hold=t+1600}else if(x<=0){x=0;dir=1;hold=t+1600}g.scrollLeft=x};
+new IntersectionObserver(es=>{vis=es[0].isIntersecting;last=0},{threshold:.3}).observe(g);
+raf=requestAnimationFrame(tick);upd()})();</script></body></html>
