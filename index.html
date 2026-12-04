@@ -257,11 +257,6 @@ let t=0;function par(){t=0;const h=innerHeight;P.forEach(e=>{const r=e.parentEle
 if(R){addEventListener("scroll",()=>{t||(t=requestAnimationFrame(par))},{passive:true});addEventListener("resize",par);par()}
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll(".rv").forEach(e=>io.observe(e));
-const seed=[["Your next chapter is already loading.","Jamal"],["Keep showing up. Your time is coming.","Jamal"],["Rhythm is proof that chaos can become something beautiful.","Jamal"]];
-let mine=[];try{mine=JSON.parse(localStorage.getItem("jjm_msgs")||"[]")}catch(e){}
-function draw(){const l=q("#ml");l.textContent="";[...mine,...seed].forEach(([m,n])=>{const b=document.createElement("blockquote");b.textContent="\u201C"+m+"\u201D";const c=document.createElement("cite");c.textContent=n||"Anonymous";b.append(c);l.append(b)})}
-draw();
-q("#mf").addEventListener("submit",e=>{e.preventDefault();const m=q("#mt").value.trim();if(!m)return;mine.unshift([m,q("#mn").value.trim()]);try{localStorage.setItem("jjm_msgs",JSON.stringify(mine.slice(0,20)))}catch(x){}q("#mf").reset();q("#mo").textContent="Posted. Thank you for the light.";draw()});
 q("#sf").addEventListener("submit",e=>{e.preventDefault();try{localStorage.setItem("jjm_signup",q("#se").value)}catch(x){}q("#sf").reset();q("#so").textContent="You’re locked in. Stay tuned."});
 const DATES=[];/* add dates like {m:"NOV",d:"14",c:"City, ST",v:"Venue",u:"https://tickets",t:"Tickets"} */
 (function(){const l=q("#dl");if(!DATES.length){l.innerHTML='<div class="empty"><h3>New dates dropping soon</h3><p>Stay locked in to hear first.</p><a class="btn p" href="#lock" style="margin-top:14px">Lock me in</a></div>';return}
