@@ -81,7 +81,7 @@ nav div::-webkit-scrollbar{display:none}nav div{overflow-x:auto;white-space:nowr
 .rv{opacity:0;transform:translateY(26px);transition:.9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.mq div{animation:none}}
 </style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6"/></filter></svg>
-<nav><img src="assets/img-1e635e2a60.png" alt="Jamal J. Moore"><div><a class="h" href="#about">About</a><a href="#next">Next</a><a href="#band">Band Electrik</a><a href="#kairos">Kairos Worldwide</a><a href="#lock" style="color:var(--cy)">Stay Locked In</a></div></nav>
+<nav><img src="assets/img-1e635e2a60.png" alt="Jamal J. Moore"><div><a class="h" href="#about">About</a><a href="#band">Band Electrik</a><a href="#kairos">Kairos Worldwide</a><a href="#lock" style="color:var(--cy)">Stay Locked In</a></div></nav>
 
 
 
@@ -131,7 +131,7 @@ nav div::-webkit-scrollbar{display:none}nav div{overflow-x:auto;white-space:nowr
 <li class="cta"><a href="#lock"><span class="n">&rarr;</span><span class="name">Your brand <em>next.</em></span><span class="meta"><b>Work with Jamal</b>Campaigns &middot; content &middot; live</span></a></li>
 </ul></div></section>
 
-<section id="next"><div class="w"><p class="k">Next</p><h2>On the calendar.</h2><div class="dates rv" id="dl"></div></div></section>
+
 
 <section id="band" style="padding-top:0"><div class="w two"><div class="rv"><img src="assets/img-48c2a3fd40.png" alt="Band Electrik" style="height:110px;width:auto;margin-bottom:22px"><p class="k">Band Electrik</p><h2>The heart behind it.</h2>
 <p class="lead">Founded by Jamal J. Moore, Band Electrik is a genre-blending collective built on rhythm, soul and live energy.</p>
@@ -164,6 +164,6 @@ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.targ
 document.querySelectorAll(".rv").forEach(e=>io.observe(e));
 q("#sf").addEventListener("submit",e=>{e.preventDefault();try{localStorage.setItem("jjm_signup",q("#se").value)}catch(x){}q("#sf").reset();q("#so").textContent="You’re locked in. Stay tuned."});
 const DATES=[];/* add dates like {m:"NOV",d:"14",c:"City, ST",v:"Venue",u:"https://tickets",t:"Tickets"} */
-(function(){const l=q("#dl");if(!DATES.length){l.innerHTML='<div class="empty"><h3>New dates dropping soon</h3><p>Stay locked in to hear first.</p><a class="btn p" href="#lock" style="margin-top:14px">Lock me in</a></div>';return}
+(function(){const l=q("#dl");if(!l)return;if(!DATES.length){l.innerHTML='<div class="empty"><h3>New dates dropping soon</h3><p>Stay locked in to hear first.</p><a class="btn p" href="#lock" style="margin-top:14px">Lock me in</a></div>';return}
 DATES.forEach(x=>{const r=document.createElement("div");r.className="dt";const d=document.createElement("b"),s=document.createElement("small");s.textContent=x.m;d.append(s,document.createTextNode(x.d));const i=document.createElement("div"),h3=document.createElement("h3"),pp=document.createElement("p");h3.textContent=x.c;pp.textContent=x.v;i.append(h3,pp);r.append(d,i);if(x.u){const a=document.createElement("a");a.className="btn";a.href=x.u;a.target="_blank";a.rel="noopener";a.textContent=x.t||"Details";r.append(a)}l.append(r)})})();
 </script></body></html>
