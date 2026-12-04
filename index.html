@@ -84,118 +84,7 @@ nav div::-webkit-scrollbar{display:none}nav div{overflow-x:auto;white-space:nowr
 <nav><img src="assets/img-1e635e2a60.png" alt="Jamal J. Moore"><div><a class="h" href="#about">About</a><a href="#next">Next</a><a href="#band">Band Electrik</a><a href="#kairos">Kairos Worldwide</a><a href="#lock" style="color:var(--cy)">Stay Locked In</a></div></nav>
 
 
-<style id="ring-css">
-header.hero{position:relative}
-#ring{--rp:#f4f0e6;--ri:#0a0a0a;--rc:#a66bff;--rm:#9a968e;position:relative;min-height:100svh;overflow:hidden;background:radial-gradient(1100px 700px at 50% 42%,#1d1430 0%,#0a0a0a 64%);color:#f2efe9;display:flex;flex-direction:column;padding-top:calc(76px + env(safe-area-inset-top,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-bottom:28px;box-sizing:border-box;font-family:Archivo,system-ui,sans-serif}
-#ring .r-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;max-width:1180px;width:100%;margin:0 auto}
-#ring .r-k{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--rc);margin:0 0 6px}
-#ring h1.r-h{font:900 clamp(34px,7vw,76px)/.92 Archivo,sans-serif;letter-spacing:-.03em;margin:0;text-transform:uppercase}
-#ring h1.r-h em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:0;color:var(--rc)}
-#ring .r-modes{display:flex;gap:6px;flex-wrap:wrap}
-#ring .r-modes button{font:700 11px Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#f2efe9;background:rgba(255,255,255,.06);border:1px solid rgba(242,239,233,.18);border-radius:40px;padding:9px 14px;cursor:pointer}
-#ring .r-modes button[aria-pressed=true]{background:#f2efe9;color:#0a0a0a;border-color:#f2efe9}
-#ring .r-modes button:focus-visible,#ring .r-card:focus-visible,#ring .r-arrow:focus-visible{outline:2px solid var(--rc);outline-offset:3px}
-#ring .r-stage{position:relative;flex:1;min-height:440px;perspective:1300px;display:flex;align-items:center;justify-content:center;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
-#ring .r-stage.drag{cursor:grabbing}
-#ring .r-spin{position:relative;width:var(--cw);height:var(--ch);transform-style:preserve-3d;will-change:transform}
-#ring .r-card{position:absolute;inset:0;border:0;padding:0;background:#111;border-radius:18px;overflow:hidden;cursor:pointer;box-shadow:0 30px 60px rgba(0,0,0,.55);transition:filter .3s,opacity .3s;backface-visibility:hidden;-webkit-backface-visibility:hidden}
-#ring .r-card img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
-#ring .r-card.logo{background:radial-gradient(circle at 50% 40%,#2a1d44,#0d0d10 70%)}
-#ring .r-card.logo img{object-fit:contain;padding:18%;box-sizing:border-box}
-#ring .r-card .r-lab{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.85));text-align:left;font:800 12px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#f2efe9}
-#ring .r-card .r-lab b{color:var(--rc);margin-right:8px}
-#ring .r-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:46px;height:46px;border-radius:50%;border:1px solid rgba(242,239,233,.25);background:rgba(10,10,10,.6);color:#f2efe9;font-size:20px;cursor:pointer}
-#ring .r-prev{left:0}#ring .r-next{right:0}
-#ring .r-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;max-width:1180px;width:100%;margin:0 auto;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rm)}
-#ring .r-foot a{color:#f2efe9;text-decoration:none;border-bottom:1px solid var(--rc)}
-#ring.grid .r-stage{perspective:none;cursor:default;align-items:flex-start;padding-top:20px}
-#ring.grid .r-spin{width:min(1100px,100%);height:auto;transform:none!important;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
-#ring.grid .r-card{position:relative;inset:auto;transform:none!important;aspect-ratio:3/4;opacity:1!important;filter:none!important}
-#ring.grid .r-arrow{display:none}
-#ring.focus .r-stage{filter:blur(9px) brightness(.55);transition:filter .4s}
-#r-focus{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center;gap:28px;padding:calc(env(safe-area-inset-top,0px) + 16px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 24px) max(16px,env(safe-area-inset-left,0px));background:rgba(10,10,10,.35);box-sizing:border-box}
-#r-focus[hidden]{display:none}
-#r-focus .f-card{width:min(340px,42vw);aspect-ratio:3/4;border-radius:20px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.6);animation:rStep .55s cubic-bezier(.2,.9,.2,1);align-self:center;position:relative;background:#111}
-#r-focus .f-card img{width:100%;height:100%;object-fit:cover;display:block}
-#r-focus .f-card.logo{background:radial-gradient(circle at 50% 40%,#2a1d44,#0d0d10 70%)}#r-focus .f-card.logo img{object-fit:contain;padding:16%;box-sizing:border-box}
-#r-focus .f-title{position:absolute;top:14px;left:16px;font:400 30px/1 "Instrument Serif",Georgia,serif;font-style:italic;color:#f2efe9;text-shadow:0 2px 12px rgba(0,0,0,.7)}
-#r-focus .f-title b{font:900 13px Archivo,sans-serif;font-style:normal;letter-spacing:.18em;color:var(--rc,#a66bff);display:block;margin-bottom:4px}
-#r-focus .rcpt{align-self:flex-start;width:min(330px,46vw);max-height:calc(100% - 10px);overflow:auto;background:#f4f0e6;color:#16140f;font:500 12.5px/1.5 "Courier New",ui-monospace,monospace;padding:20px 20px 16px;box-shadow:0 30px 60px rgba(0,0,0,.45);animation:rPrint .9s steps(14,end);transform-origin:top;-webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 8px) no-repeat,radial-gradient(circle at 6px 0,transparent 5px,#000 5.5px) bottom/12px 8px repeat-x;mask:linear-gradient(#000,#000) top/100% calc(100% - 8px) no-repeat,radial-gradient(circle at 6px 0,transparent 5px,#000 5.5px) bottom/12px 8px repeat-x}
-#r-focus .rcpt h3{margin:0;font:900 20px Archivo,sans-serif;letter-spacing:.04em;text-align:center}
-#r-focus .rcpt .sub{text-align:center;font-size:11px;letter-spacing:.16em;margin:2px 0 10px}
-#r-focus .rcpt .meta{display:flex;justify-content:space-between;font-size:11px;border-top:1px dashed #16140f;border-bottom:1px dashed #16140f;padding:6px 0;margin-bottom:8px}
-#r-focus .rcpt ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
-#r-focus .rcpt li{display:flex;justify-content:space-between;gap:10px}
-#r-focus .rcpt li span:last-child{white-space:nowrap;font-weight:700}
-#r-focus .rcpt .tot{display:flex;justify-content:space-between;gap:10px;border-top:1px dashed #16140f;margin-top:10px;padding-top:8px;font:900 17px Archivo,sans-serif;text-transform:uppercase}
-#r-focus .rcpt a.go{display:block;margin:12px 0 10px;background:#16140f;color:#f4f0e6;text-align:center;text-decoration:none;font:800 12px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:12px}
-#r-focus .rcpt .bar{height:42px;background:repeating-linear-gradient(90deg,#16140f 0 2px,transparent 2px 4px,#16140f 4px 7px,transparent 7px 8px,#16140f 8px 9px,transparent 9px 12px);margin:6px 0}
-#r-focus .rcpt .thx{text-align:center;font-size:10.5px;letter-spacing:.16em}
-#r-focus .f-close{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);right:max(16px,env(safe-area-inset-right,0px));width:44px;height:44px;border-radius:50%;border:1px solid rgba(242,239,233,.3);background:rgba(10,10,10,.7);color:#f2efe9;font-size:20px;cursor:pointer;z-index:2}
-#r-focus .f-nav{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 18px);left:50%;transform:translateX(-50%);display:flex;gap:8px}
-#r-focus .f-nav button{border:1px solid rgba(242,239,233,.3);background:rgba(10,10,10,.7);color:#f2efe9;border-radius:40px;padding:9px 16px;font:700 11px Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
-@keyframes rPrint{from{clip-path:inset(0 0 100% 0);transform:translateY(-30px)}to{clip-path:inset(0 0 0 0);transform:none}}
-@keyframes rStep{from{transform:scale(.7) translateY(30px);opacity:0}to{transform:none;opacity:1}}
-@media (max-width:700px){#r-focus{flex-direction:column;align-items:center;justify-content:flex-start;gap:14px;overflow:auto}#r-focus .f-card{width:min(230px,62vw)}#r-focus .rcpt{width:min(360px,100%);align-self:center;max-height:none;overflow:visible}#r-focus .f-nav{position:static;transform:none;padding-bottom:10px}#ring .r-stage{min-height:400px}}
-@media (prefers-reduced-motion:reduce){#r-focus .rcpt,#r-focus .f-card{animation:none}}
-</style>
-<section id="ring" aria-label="Choose a side of Jamal">
-  <div class="r-top">
-    <div><p class="r-k">The official Jamal J. Moore</p><h1 class="r-h">Pick a <em>side</em> of me.</h1></div>
-    <div class="r-modes" role="group" aria-label="View">
-      <button type="button" data-mode="ring" aria-pressed="true">Ring</button>
-      <button type="button" data-mode="grid" aria-pressed="false">Grid</button>
-      <button type="button" data-mode="shuffle" aria-pressed="false">Shuffle</button>
-    </div>
-  </div>
-  <div class="r-stage" id="r-stage">
-    <button class="r-arrow r-prev" type="button" aria-label="Previous">&#8592;</button>
-    <div class="r-spin" id="r-spin"></div>
-    <button class="r-arrow r-next" type="button" aria-label="Next">&#8594;</button>
-  </div>
-  <div class="r-foot"><span id="r-now">01 / 06 · On the kit</span><span>Drag to spin · Tap to open the receipt</span><a href="#about">Scroll for the story &#8595;</a></div>
-</section>
-<div id="r-focus" hidden role="dialog" aria-modal="true" aria-label="Receipt">
-  <button class="f-close" type="button" aria-label="Close">&#10005;</button>
-  <div class="f-card" id="f-card"></div>
-  <div class="rcpt" id="f-rcpt"></div>
-  <div class="f-nav"><button type="button" data-f="-1">&#8592; Prev</button><button type="button" data-f="1">Next &#8594;</button></div>
-</div>
-<script>
-(()=>{
-const C=[{"n": "01", "t": "On the kit", "img": "assets/img-e721cbd920.jpg", "kind": "photo", "items": [["Pop Drummer of the Year", "2025"], ["Drumeo Awards", "WIN"], ["Drummer \u00b7 Producer", "SINCE DAY 1"], ["Musical director", "MD"], ["Pop, gospel, R&B, K-pop, rock", "ALL OF IT"], ["Maryland native", "MD"]], "total": ["Award-winning", "1 OF 1"], "cta": ["See the receipts", "#credits"]}, {"n": "02", "t": "On tour", "img": "assets/img-536ac816ad.jpg", "kind": "photo", "items": [["Ariana Grande", "ETERNAL SUNSHINE"], ["Stray Kids", "dominATE"], ["Usher", "TOUR"], ["TLC", "TOUR"], ["Daughtry", "TOUR"], ["Kelly Rowland", "TOUR"], ["Natasha Bedingfield", "TOUR"], ["Backstreet Boys", "TOUR"], ["CeeLo Green", "TOUR"]], "total": ["And many more", "GROWING"], "cta": ["Book Jamal", "#lock"]}, {"n": "03", "t": "The records", "img": "assets/img-9061933538.jpg", "kind": "photo", "items": [["Voyager \u00b7 album", "BILLBOARD TOP 10"], ["Contemporary Jazz chart", "MULTI-WEEK"], ["Paradise ft. Kenyon Dixon", "SINGLE"], ["Paradise \u00b7 Coldplay remix", "REMIX"], ["Bob's Cookout", "BAND ELECTRIK"], ["w/ Kim Burrell & Ashley Jayy", "FEAT."], ["Week one streams", "13K+"]], "total": ["Every record, his own", "OFFICIAL"], "cta": ["See the credits", "#credits"]}, {"n": "04", "t": "Band Electrik", "img": "assets/img-48c2a3fd40.png", "kind": "logo", "items": [["Founded by Jamal J. Moore", "FOUNDER"], ["Genre-blending collective", "LIVE"], ["Billboard Top 100 World Music", "CHARTED"], ["Bob's Cookout", "FEATURED"], ["Songs in the Key of Electrik", "NOV 22"]], "total": ["Rhythm, soul, live energy", "ON"], "cta": ["Meet the band", "#band"]}, {"n": "05", "t": "Kairos Worldwide", "img": "assets/img-7e389a9559.jpg", "kind": "photo", "items": [["Clothing & inspiration", "BRAND"], ["Hoodies", "SHOP"], ["Caps", "SHOP"], ["Tees", "SHOP"], ["Kairos: the right moment", "GREEK"]], "total": ["The right moment, worn", "WEAR IT"], "cta": ["Enter Kairos", "#kairos"]}, {"n": "06", "t": "Recognized", "img": "assets/img-b93b5f7806.jpg", "kind": "logo", "items": [["Black & Unlimited", "SELECTED"], ["Digital Development Program", "CREATOR"], ["Presented by HOORAE \u00d7 Walmart", "PARTNER"], ["Year after year", "MULTI-YEAR"]], "total": ["Chosen creator", "\u2713"], "cta": ["Read more", "#recognized"]}],N=C.length,root=document.getElementById('ring'),spin=document.getElementById('r-spin'),stage=document.getElementById('r-stage'),now=document.getElementById('r-now'),fx=document.getElementById('r-focus');
-const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
-let rot=0,target=0,R=380,vel=0,cur=0,mode='ring',focused=-1;
-C.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.className='r-card'+(c.kind==='logo'?' logo':'');b.dataset.i=i;b.setAttribute('aria-label',c.n+' '+c.t+'. Open receipt');b.innerHTML=`<img src="${c.img}" alt=""><span class="r-lab"><b>${c.n}</b>${esc(c.t)}</span>`;spin.appendChild(b);});
-const cards=[...spin.children];
-function size(){const w=stage.clientWidth,h=stage.clientHeight;const cw=Math.max(150,Math.min(260,w*.24,h*.62*0.75));spin.style.setProperty('--cw',cw+'px');spin.style.setProperty('--ch',cw*4/3+'px');R=Math.max(cw*1.05,Math.min(w*.42,cw*N/(2*Math.PI)*1.25));}
-function layout(){const a=360/N;cards.forEach((el,i)=>{const ang=i*a+rot;const rad=ang*Math.PI/180;const z=Math.cos(rad);el.style.transform=`rotateY(${i*a}deg) translateZ(${R}px)`;el.style.opacity=(.35+.65*(z+1)/2).toFixed(2);el.style.filter=z<.2?'brightness(.6)':'none';});spin.style.transform=`translateZ(${-R}px) rotateY(${rot}deg)`;
-  const idx=((Math.round(-rot/(360/N))%N)+N)%N;if(idx!==cur){cur=idx;}now.textContent=`${C[cur].n} / 0${N} · ${C[cur].t}`;}
-function tick(){if(mode==='ring'&&!dragging){rot+=(target-rot)*.12;if(Math.abs(target-rot)<.01)rot=target;}layout();requestAnimationFrame(tick);}
-function snap(){const a=360/N;target=Math.round(rot/a)*a;}
-function go(d){const a=360/N;target=Math.round(target/a)*a-d*a;}
-let dragging=false,sx=0,sr=0,moved=0,lastX=0,lastT=0;
-stage.addEventListener('pointerdown',e=>{if(mode!=='ring'||e.target.closest('.r-arrow'))return;dragging=true;moved=0;sx=lastX=e.clientX;sr=rot;lastT=performance.now();stage.classList.add('drag');});
-window.addEventListener('pointermove',e=>{if(!dragging)return;const dx=e.clientX-sx;moved=Math.max(moved,Math.abs(dx));rot=sr+dx*.28;const t=performance.now();vel=(e.clientX-lastX)/Math.max(1,t-lastT);lastX=e.clientX;lastT=t;});
-window.addEventListener('pointerup',()=>{if(!dragging)return;dragging=false;stage.classList.remove('drag');rot+=vel*60;snap();});
-stage.addEventListener('wheel',e=>{if(mode!=='ring'||Math.abs(e.deltaX)<Math.abs(e.deltaY))return;e.preventDefault();rot-=e.deltaX*.15;clearTimeout(stage._w);stage._w=setTimeout(snap,120);},{passive:false});
-root.querySelector('.r-prev').onclick=()=>go(-1);root.querySelector('.r-next').onclick=()=>go(1);
-spin.addEventListener('click',e=>{const b=e.target.closest('.r-card');if(!b||moved>6)return;const i=+b.dataset.i;if(mode==='ring'&&i!==cur){const a=360/N;let d=((i-cur)%N+N)%N;if(d>N/2)d-=N;target=Math.round(target/a)*a-d*a;setTimeout(()=>open(i),380);}else open(i);});
-root.querySelector('.r-modes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const m=b.dataset.mode;
-  if(m==='shuffle'){setMode('ring');const k=1+Math.floor(Math.random()*(N-1));go(k);setTimeout(()=>open(cur),700);return;}setMode(m);});
-function setMode(m){mode=m;root.classList.toggle('grid',m==='grid');root.querySelectorAll('.r-modes button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.mode===m)));}
-function open(i){focused=i;const c=C[i];const d=new Date();const ds=`${d.getMonth()+1}/${d.getDate()}/${String(d.getFullYear()).slice(2)}`;
-  document.getElementById('f-card').className='f-card'+(c.kind==='logo'?' logo':'');document.getElementById('f-card').innerHTML=`<img src="${c.img}" alt="${esc(c.t)}"><div class="f-title"><b>${c.n}.</b>${esc(c.t)}</div>`;
-  const r=document.getElementById('f-rcpt');r.style.animation='none';void r.offsetWidth;r.style.animation='';
-  r.innerHTML=`<h3>JAMAL J. MOORE</h3><div class="sub">DRUMMER · PRODUCER · ARTIST</div><div class="meta"><span>SIDE ${c.n} · ${esc(c.t.toUpperCase())}</span><span>${ds}</span></div><ul>${c.items.map(([a,b])=>`<li><span>${esc(a)}</span><span>${esc(b)}</span></li>`).join('')}</ul><div class="tot"><span>${esc(c.total[0])}</span><span>${esc(c.total[1])}</span></div><a class="go" href="${c.cta[1]}">${esc(c.cta[0])} &#8594;</a><div class="bar" aria-hidden="true"></div><div class="thx">THANK YOU FOR STAYING LOCKED IN</div>`;
-  fx.hidden=false;root.classList.add('focus');fx.querySelector('.f-close').focus({preventScroll:true});}
-function close(){fx.hidden=true;root.classList.remove('focus');focused=-1;}
-fx.addEventListener('click',e=>{if(e.target===fx||e.target.closest('.f-close'))close();const n=e.target.closest('[data-f]');if(n){const i=(focused+ +n.dataset.f+N)%N;go(+n.dataset.f);open(i);}if(e.target.closest('a.go'))close();});
-document.addEventListener('keydown',e=>{if(!fx.hidden){if(e.key==='Escape')close();if(e.key==='ArrowRight'){go(1);open((focused+1)%N);}if(e.key==='ArrowLeft'){go(-1);open((focused-1+N)%N);}return;}
-  const r=root.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight||mode!=='ring')return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);});
-addEventListener('resize',size);size();layout();requestAnimationFrame(tick);
-})();
-</script>
+
 <header class="hero"><div class="bg" data-s=".18"></div><div class="w">
 <img class="logo" src="assets/img-1e635e2a60.png" alt="Jamal J. Moore">
 <p class="tag serif">Drummer. Producer. Artist. <em>Architect.</em></p>
@@ -220,11 +109,27 @@ addEventListener('resize',size);size();layout();requestAnimationFrame(tick);
 <div><small>Release</small><h3>Bob’s Cookout</h3><p>With Band Electrik, Kim Burrell and Ashley Jayy. Top 100 Apple Music World stats and 13K+ streams in week one.</p></div></div>
 <p class="k" style="margin-top:68px">On the road</p><h2 style="font-size:clamp(28px,5.5vw,52px)">Touring.</h2><div class="rel a rv"><div><small>On tour with</small><h3>Ariana Grande</h3><p>Eternal Sunshine Tour</p></div><div><small>On tour with</small><h3>Stray Kids</h3><p>dominATE World Tour</p></div><div><small>On tour with</small><h3>Usher</h3></div><div><small>On tour with</small><h3>TLC</h3></div><div><small>On tour with</small><h3>Daughtry</h3></div><div><small>On tour with</small><h3>Kelly Rowland</h3></div><div><small>On tour with</small><h3>Natasha Bedingfield</h3></div><div><small>On tour with</small><h3>Backstreet Boys</h3></div><div><small>On tour with</small><h3>CeeLo Green</h3></div><div><small>Plus</small><h3>And many more</h3><p>The list keeps growing</p></div></div></div></section>
 
-<section id="recognized" style="padding-top:0"><div class="w two"><div class="rv"><img src="assets/img-0b83217d26.jpg" alt="HOORAE x Walmart Black &amp; Unlimited Digital Development Program" style="width:100%;max-width:440px;border:1px solid var(--line)"></div>
-<div class="rv"><p class="k">Recognized</p><h2>Chosen creator.</h2>
-<p class="lead">Selected for the Black &amp; Unlimited Digital Development Program, year after year.</p>
-<p>A creator initiative from Issa Rae&rsquo;s HOORAE and Walmart that gives chosen Black creators the tools, mentorship and education to grow their digital brands.</p>
-<div class="rel" style="grid-template-columns:1fr;margin-top:22px"><div><small>Program</small><h3>Black &amp; Unlimited Digital Development</h3></div><div><small>Presented by</small><h3>HOORAE &times; Walmart</h3></div><div><small>Role</small><h3>Selected creator, multiple years</h3></div></div></div></div></section>
+<style>
+.cw{list-style:none;margin:28px 0 0;padding:0;border-bottom:1px solid var(--line)}
+.cw li{border-top:1px solid var(--line)}
+.cw a,.cw .row{display:grid;grid-template-columns:56px 1fr auto;gap:8px 24px;align-items:baseline;padding:26px 4px;text-decoration:none;color:inherit;transition:padding .3s,color .3s}
+.cw .n{font:600 12px/1 Archivo,sans-serif;letter-spacing:.2em;color:var(--cy)}
+.cw .name{font:900 clamp(26px,5vw,54px)/.95 Archivo,sans-serif;letter-spacing:-.03em;text-transform:uppercase}
+.cw .name em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:0;color:var(--cy)}
+.cw .meta{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);text-align:right;line-height:1.7}
+.cw .meta b{display:block;color:var(--bone);font-weight:600}
+.cw a:hover,.cw a:focus-visible{padding-left:18px;color:var(--cy);outline:none}
+.cw .cta .name{color:var(--mute)}.cw .cta a:hover .name{color:var(--cy)}
+@media(max-width:640px){.cw a,.cw .row{grid-template-columns:40px 1fr}.cw .meta{grid-column:2;text-align:left}}
+</style>
+<section id="creator" style="padding-top:0"><div class="w rv">
+<p class="k">Creator work</p><h2>Brands &amp; <span class="serif" style="text-transform:none;color:var(--cy)">collabs.</span></h2>
+<p style="max-width:62ch;color:#cfcac1">Partnerships, campaigns and creator programs across music, fashion and media.</p>
+<ul class="cw">
+<!-- To add a collab, copy one <li> and change the number, name and details. -->
+<li><div class="row"><span class="n">01</span><span class="name">Black &amp; Unlimited</span><span class="meta"><b>HOORAE &times; Walmart</b>Selected creator &middot; multiple years</span></div></li>
+<li class="cta"><a href="#lock"><span class="n">&rarr;</span><span class="name">Your brand <em>next.</em></span><span class="meta"><b>Work with Jamal</b>Campaigns &middot; content &middot; live</span></a></li>
+</ul></div></section>
 
 <section id="next"><div class="w"><p class="k">Next</p><h2>On the calendar.</h2><div class="dates rv" id="dl"></div></div></section>
 
